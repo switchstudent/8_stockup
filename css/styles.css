@@ -1,0 +1,31 @@
+html,
+body {
+  height: 100%;
+  max-width: 768px;
+  margin: auto;
+}
+body {
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1;
+}
+
+.theme-toggle {
+  padding-top: 1.5rem;
+}
+
+.neog-footer {
+  text-align: center;
+}
+.out-of-stock {
+  color: #dd0505;
+}
+.low-stock {
+  color: #e9a001;
+}
+table tr:hover td {
+  cursor: pointer;
+  background-color: #1c2b52;
+}
